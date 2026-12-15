@@ -2,29 +2,27 @@
   "fonte": "Banco Central do Brasil — taxas médias de juros por instituição financeira",
   "url": "https://www.bcb.gov.br/estatisticas/reporttxjuros",
   "nota": "Taxa média praticada pelo banco no mês, sem a TR (pós-fixado referenciado em TR), pessoa física. As taxas reguladas incluem programas subsidiados (MCMV/FGTS).",
-  "gerado": "2026-12-08",
+  "gerado": "2026-12-15",
   "mercado": {
     "modalidade": "Financiamento imobiliário com taxas de mercado - Pós-fixado referenciado em TR",
     "serie": "mensal",
-    "periodo": "out/2026",
+    "periodo": "nov/2026",
     "bancos": {
       "caixa": 11.97,
-      "bb": 14.42,
-      "itau": 12.22,
-      "bradesco": 12.27,
-      "santander": 12.32
+      "bb": 14.05,
+      "itau": 12.41,
+      "santander": 12.4
     }
   },
   "reguladas": {
     "modalidade": "Financiamento imobiliário com taxas reguladas - Pós-fixado referenciado em TR",
     "serie": "mensal",
-    "periodo": "out/2026",
+    "periodo": "nov/2026",
     "bancos": {
-      "caixa": 7.87,
-      "bb": 10.56,
-      "itau": 11.86,
-      "bradesco": 11.78,
-      "santander": 11.86
+      "caixa": 7.92,
+      "bb": 10.86,
+      "itau": 11.85,
+      "santander": 11.85
     }
   }
 }
